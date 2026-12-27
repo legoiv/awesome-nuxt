@@ -1,3 +1,4 @@
 Temporary trigger file for the ASN-3 staged workflow test in legoiv/awesome-nuxt.
 Pushed after opening the test PR to produce a synchronize event.
 Second synchronize event after enabling the temporary fork-only trigger.
+Third synchronize event after fixing the runner Git identity.
