@@ -1,0 +1,1 @@
+Temporary trigger file for the ASN-3 staged workflow test in legoiv/awesome-nuxt.
