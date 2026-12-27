@@ -18,7 +18,7 @@ env:
 
 jobs:
   set_deploy_environment:
-    if: (github.event.action != 'closed' || github.event.pull_request.merged == true) && github.event.pull_request.head.ref != 'test/clone-workflow-bootstrap'
+    if: github.event.action != 'closed' || github.event.pull_request.merged == true
     runs-on: ubuntu-latest
     steps:
       - name: Set deploy environment as pr-${{ github.event.number }}
@@ -77,7 +77,7 @@ jobs:
       netlify_deploy_alias: ${{ steps.deploy_environment.outputs.netlify_deploy_alias }}
 
   deploy:
-    if: (github.event.action != 'closed' || github.event.pull_request.merged == true) && github.event.pull_request.head.ref != 'test/clone-workflow-bootstrap'
+    if: github.event.action != 'closed' || github.event.pull_request.merged == true
     needs: set_deploy_environment
     environment:
       name: ${{ needs.set_deploy_environment.outputs.github_environment }}
